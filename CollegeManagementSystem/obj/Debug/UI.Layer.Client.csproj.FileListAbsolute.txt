@@ -1,0 +1,58 @@
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\UI.Layer.Client.csproj.AssemblyReference.cache
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.exe.config
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormAdmin.resources
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormLogin.resources
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormStudent.resources
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormTeacher.resources
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.Properties.Resources.resources
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\UI.Layer.Client.csproj.GenerateResource.cache
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\UI.Layer.Client.csproj.CoreCompileInputs.cache
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.exe
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.pdb
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\CollegeManagementSystem.exe.config
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\CollegeManagementSystem.exe
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\CollegeManagementSystem.pdb
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\Business.Layer.dll
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\Data.Layer.dll
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\System.Configuration.ConfigurationManager.dll
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\Business.Layer.pdb
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\Data.Layer.pdb
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\System.Configuration.ConfigurationManager.xml
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\UI.Layer.F1F7AD68.Up2Date
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormStudentUpdate.resources
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormStudentAdd.resources
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormTeacherAdd.resources
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormTeacherUpdate.resources
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\BouncyCastle.Cryptography.dll
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\itextsharp.dll
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\BouncyCastle.Cryptography.xml
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\itextsharp.xml
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\CollegeManagementSystem.exe.config
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\CollegeManagementSystem.exe
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\CollegeManagementSystem.pdb
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\Business.Layer.dll
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\Data.Layer.dll
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\itextsharp.dll
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\Business.Layer.pdb
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\Data.Layer.pdb
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\itextsharp.xml
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\UI.Layer.Client.csproj.AssemblyReference.cache
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.exe.config
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormAdmin.resources
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormLogin.resources
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormStudent.resources
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormStudentAdd.resources
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormStudentUpdate.resources
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormTeacher.resources
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormTeacherAdd.resources
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormTeacherUpdate.resources
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.Properties.Resources.resources
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\UI.Layer.Client.csproj.GenerateResource.cache
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\UI.Layer.Client.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\UI.Layer.F1F7AD68.Up2Date
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.exe
+C:\Users\ASUS\Downloads\CollegeManagementSystem\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.pdb

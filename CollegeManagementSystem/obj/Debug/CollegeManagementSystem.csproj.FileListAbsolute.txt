@@ -1,0 +1,17 @@
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\CollegeManagementSystem.exe.config
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\CollegeManagementSystem.exe
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\CollegeManagementSystem.pdb
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.csproj.AssemblyReference.cache
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormLogin.resources
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.Properties.Resources.resources
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.csproj.GenerateResource.cache
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.csproj.CoreCompileInputs.cache
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.exe
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.pdb
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.exe.config
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormAdmin.resources
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormStudent.resources
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeManagementSystem.FormTeacher.resources
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\System.Configuration.ConfigurationManager.dll
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\bin\Debug\System.Configuration.ConfigurationManager.xml
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\CollegeManagementSystem\obj\Debug\CollegeM.F069A370.Up2Date

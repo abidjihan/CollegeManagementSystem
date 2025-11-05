@@ -1,0 +1,11 @@
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Business.Layer\bin\Debug\Business.Layer.dll
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Business.Layer\bin\Debug\Business.Layer.pdb
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Business.Layer\obj\Debug\Business.Layer.csproj.AssemblyReference.cache
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Business.Layer\obj\Debug\Business.Layer.csproj.CoreCompileInputs.cache
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Business.Layer\obj\Debug\Business.Layer.dll
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Business.Layer\obj\Debug\Business.Layer.pdb
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Business.Layer\bin\Debug\BouncyCastle.Cryptography.dll
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Business.Layer\bin\Debug\itextsharp.dll
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Business.Layer\bin\Debug\BouncyCastle.Cryptography.xml
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Business.Layer\bin\Debug\itextsharp.xml
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Business.Layer\obj\Debug\Business.387F0729.Up2Date

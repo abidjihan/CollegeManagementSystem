@@ -1,0 +1,11 @@
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Data.Layer\bin\Debug\Data.Layer.dll
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Data.Layer\bin\Debug\Data.Layer.pdb
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Data.Layer\obj\Debug\Data.Layer.csproj.AssemblyReference.cache
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Data.Layer\obj\Debug\Data.Layer.csproj.CoreCompileInputs.cache
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Data.Layer\obj\Debug\Data.Layer.dll
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Data.Layer\obj\Debug\Data.Layer.pdb
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Data.Layer\bin\Debug\BouncyCastle.Cryptography.dll
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Data.Layer\bin\Debug\itextsharp.dll
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Data.Layer\bin\Debug\BouncyCastle.Cryptography.xml
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Data.Layer\bin\Debug\itextsharp.xml
+S:\Programming Practice\C#\Visual Studio 2022\Student Tasks and Projects\CollegeManagementSystem\Data.Layer\obj\Debug\Data.Layer.csproj.Up2Date
