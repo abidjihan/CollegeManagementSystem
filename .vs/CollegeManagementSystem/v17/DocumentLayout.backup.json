@@ -3,7 +3,7 @@
   "WorkspaceRootPath": "C:\\Users\\ASUS\\Downloads\\CollegeManagementSystem\\CollegeManagementSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{57FC8D61-B5EC-4E6B-BBE8-794BE98DA0DF}|CollegeManagementSystem\\UI.Layer.Client.csproj|C:\\Users\\ASUS\\Downloads\\CollegeManagementSystem\\CollegeManagementSystem\\collegemanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{57FC8D61-B5EC-4E6B-BBE8-794BE98DA0DF}|CollegeManagementSystem\\UI.Layer.Client.csproj|c:\\users\\asus\\downloads\\collegemanagementsystem\\collegemanagementsystem\\collegemanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{57FC8D61-B5EC-4E6B-BBE8-794BE98DA0DF}|CollegeManagementSystem\\UI.Layer.Client.csproj|solutionrelative:collegemanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -11,7 +11,7 @@
       "RelativeMoniker": "D:0:0:{57FC8D61-B5EC-4E6B-BBE8-794BE98DA0DF}|CollegeManagementSystem\\UI.Layer.Client.csproj|solutionrelative:collegemanagementsystem\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{57FC8D61-B5EC-4E6B-BBE8-794BE98DA0DF}|CollegeManagementSystem\\UI.Layer.Client.csproj|c:\\users\\asus\\downloads\\collegemanagementsystem\\collegemanagementsystem\\collegemanagementsystem\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{57FC8D61-B5EC-4E6B-BBE8-794BE98DA0DF}|CollegeManagementSystem\\UI.Layer.Client.csproj|C:\\Users\\ASUS\\Downloads\\CollegeManagementSystem\\CollegeManagementSystem\\collegemanagementsystem\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{57FC8D61-B5EC-4E6B-BBE8-794BE98DA0DF}|CollegeManagementSystem\\UI.Layer.Client.csproj|solutionrelative:collegemanagementsystem\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -70,12 +70,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 4,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 6,
@@ -120,8 +116,7 @@
               "ToolTip": "C:\\Users\\ASUS\\Downloads\\CollegeManagementSystem\\CollegeManagementSystem\\CollegeManagementSystem\\FormAdmin.cs [Design]",
               "RelativeToolTip": "CollegeManagementSystem\\FormAdmin.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-11T05:24:03.508Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-10-11T05:24:03.508Z"
             },
             {
               "$type": "Document",
@@ -156,8 +151,7 @@
               "ToolTip": "C:\\Users\\ASUS\\Downloads\\CollegeManagementSystem\\CollegeManagementSystem\\CollegeManagementSystem\\FormLogin.cs [Design]",
               "RelativeToolTip": "CollegeManagementSystem\\FormLogin.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T12:02:12.49Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-10-10T12:02:12.49Z"
             },
             {
               "$type": "Document",
@@ -169,8 +163,7 @@
               "RelativeToolTip": "CollegeManagementSystem\\FormLogin.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T12:02:13.773Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-10T12:02:13.773Z"
             },
             {
               "$type": "Document",
@@ -228,8 +221,7 @@
               "RelativeToolTip": "CollegeManagementSystem\\FormAdmin.cs",
               "ViewState": "AgIAALEAAAAAAAAAAAAkwKUAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-11T05:24:07.046Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-11T05:24:07.046Z"
             },
             {
               "$type": "Document",
